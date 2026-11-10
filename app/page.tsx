@@ -143,11 +143,11 @@ export default function Homepage() {
       {/* Top Contact Bar */}
       <div className="bg-[#0d1a40] text-gray-200 text-xs md:text-sm py-2 px-4 border-b border-blue-900">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
-          <div className="flex items-center gap-2 font-medium">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 font-medium">
             <span className="text-[#f9d200]">📞 Helpline:</span>
-            <span>8302224782</span>
-            <span>7891002402</span>
-            <span>7891002403</span>
+            <span>8302224782</span> • <span>7891002402</span> • <span>7891002403</span>
+            <span className="hidden md:inline text-gray-500">|</span>
+            <span className="text-gray-300 font-semibold">A Unit of Prem Kanwar Group of Education</span>
           </div>
           <div className="font-bold text-[#f9d200] tracking-wide bg-white/10 px-3 py-1 rounded-full">
             हिंदी और English माध्यम उपलब्ध
@@ -156,10 +156,13 @@ export default function Homepage() {
       </div>
 
       {/* Navigation */}
-      <nav className="bg-[#162b66] text-white sticky top-0 z-50 shadow-md h-16 flex items-center">
+      <nav className="bg-[#162b66] text-white sticky top-0 z-50 shadow-md py-2 flex items-center">
         <div className="max-w-7xl mx-auto px-4 flex justify-between items-center w-full">
-          <div className="mb-4">
-            <Image src="/logo.png" alt="Pioneer Academy" width={240} height={50} className="h-14 w-auto object-contain" />
+          <div className="flex flex-col items-start">
+            <Image src="/logo.png" alt="Pioneer Academy Bikaner - A Unit of Prem Kanwar Group of Education" width={220} height={45} className="h-12 w-auto object-contain" />
+            <span className="text-[10px] md:text-xs text-[#f9d200] font-semibold tracking-wider uppercase mt-0.5">
+              A Unit of Prem Kanwar Group of Education
+            </span>
           </div>
 
           {/* Desktop Menu */}
@@ -211,7 +214,7 @@ export default function Homepage() {
             Our Result Speaks For Itself
           </h2>
           <p className="text-[#00b4d8] font-black text-xl md:text-2xl mb-8">
-            Best Results in Bikaner
+            Best Results in Bikaner — Pioneer Academy (A Unit of Prem Kanwar Group of Education)
           </p>
 
           <div className="flex flex-col gap-8">
@@ -304,14 +307,19 @@ export default function Homepage() {
       <section id="counseling-form" className="bg-gradient-to-br from-[#162b66] to-[#0d1a40] text-white pt-16 pb-24 px-4">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
-            <div className="inline-block bg-white/10 text-[#f9d200] px-4 py-1 rounded-full text-sm font-bold tracking-wide border border-[#f9d200]/30">
-              Admissions Open {academicYear}
+            <div className="flex flex-wrap gap-2 items-center">
+              <div className="inline-block bg-white/10 text-[#f9d200] px-4 py-1 rounded-full text-sm font-bold tracking-wide border border-[#f9d200]/30">
+                Admissions Open {academicYear}
+              </div>
+              <div className="inline-block bg-[#00b4d8]/20 text-white px-4 py-1 rounded-full text-xs font-semibold tracking-wide border border-[#00b4d8]/40">
+                A Unit of Prem Kanwar Group of Education
+              </div>
             </div>
             <h2 className="text-4xl md:text-6xl font-extrabold leading-tight">
-              Realize Your IIT & NEET Dreams with Bikaner’s Premier Academy.
+              Realize Your IIT & NEET Dreams with Pioneer Academy Bikaner.
             </h2>
             <p className="text-lg text-gray-300 leading-relaxed">
-              Expert faculty, personalized attention, and a proven track record. We empower ambitious students to crack highly competitive exams through a supportive and rigorous learning environment.
+              At Pioneer Academy Bikaner (A Unit of Prem Kanwar Group of Education), we combine expert faculty, personalized attention, and a proven track record to empower ambitious students to crack highly competitive exams.
             </p>
             <div className="flex flex-wrap gap-4 pt-4 items-center">
               <Link href="#programs" className="bg-[#f9d200] text-[#162b66] px-6 py-3 rounded-md font-bold text-lg hover:bg-yellow-500 transition shadow-lg">
@@ -325,7 +333,8 @@ export default function Homepage() {
 
           {/* Lead Capture Form */}
           <div className="bg-white rounded-2xl p-8 shadow-2xl text-gray-800 border-t-4 border-[#f9d200]">
-            <h3 className="text-2xl font-black text-center text-[#162b66] mb-2">Book Free Counseling</h3>
+            <h3 className="text-2xl font-black text-center text-[#162b66] mb-1">Book Free Counseling</h3>
+            <p className="text-center text-xs font-bold text-[#00b4d8] uppercase tracking-wider mb-2">Pioneer Academy Bikaner • A Unit of Prem Kanwar Group of Education</p>
             <p className="text-center text-gray-500 text-sm mb-6">Take the first step towards your dream college.</p>
             <form onSubmit={handleLeadSubmit} className="space-y-4">
               <div>
@@ -415,7 +424,7 @@ export default function Homepage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-black text-[#162b66] mb-4">Guided by Visionaries</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto text-lg">Pioneer Academy is led by educators with a collective experience of over 40 years, tailored specifically to bring top-tier competitive coaching to the students of Bikaner.</p>
+            <p className="text-gray-600 max-w-2xl mx-auto text-lg">Pioneer Academy Bikaner (A Unit of Prem Kanwar Group of Education) is led by educators with a collective experience of over 40 years, tailored specifically to bring top-tier competitive coaching to the students of Bikaner.</p>
             <div className="w-24 h-1.5 bg-[#f9d200] mx-auto rounded-full mt-6"></div>
           </div>
 
@@ -433,7 +442,7 @@ export default function Homepage() {
             <div>
               <h3 className="text-3xl font-black text-gray-900 mb-1">Dr. Narendra Shekhawat</h3>
               <p className="text-[#00b4d8] font-black text-lg mb-4 uppercase tracking-wide">Patron / Mentor</p>
-              <p className="text-gray-600 leading-relaxed text-base">Renowned for his educational philosophy and absolute dedication to bringing top-tier, structured competitive coaching to the students of Bikaner. His vision shapes the pedagogical excellence at Pioneer Academy.</p>
+              <p className="text-gray-600 leading-relaxed text-base">Renowned for his educational philosophy and absolute dedication to bringing top-tier, structured competitive coaching to the students of Bikaner. His vision shapes the pedagogical excellence at Pioneer Academy Bikaner (A Unit of Prem Kanwar Group of Education).</p>
             </div>
           </div>
 
@@ -550,12 +559,15 @@ export default function Homepage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#0d1a40] text-gray-300 py-6 px-4 border-t-4 border-[#f9d200] mt-auto">
+      <footer className="bg-[#0d1a40] text-gray-300 py-8 px-4 border-t-4 border-[#f9d200] mt-auto">
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 items-center">
           <div>
-            <div className="mb-4">
-              <Image src="/logo.png" alt="Pioneer Academy" width={160} height={40} className="h-10 w-auto object-contain" />
+            <div className="mb-2">
+              <Image src="/logo.png" alt="Pioneer Academy Bikaner" width={160} height={40} className="h-10 w-auto object-contain" />
             </div>
+            <p className="text-xs font-bold text-[#f9d200] uppercase tracking-wider mb-2">
+              Pioneer Academy Bikaner — A Unit of Prem Kanwar Group of Education
+            </p>
             <p className="text-sm text-gray-400">Bikaner&apos;s premier coaching institute for JEE Main, Advanced, NEET, and Foundation preparation.</p>
           </div>
           <div className="md:text-right">
