@@ -166,12 +166,13 @@ export default function Homepage() {
           </div>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex gap-6 font-medium items-center">
+          <div className="hidden md:flex gap-5 font-medium items-center text-sm lg:text-base">
             <Link href="/programs/neet" className="hover:text-[#f9d200] transition-colors">NEET</Link>
             <Link href="/programs/jee" className="hover:text-[#f9d200] transition-colors">JEE</Link>
             <Link href="/resources" className="hover:text-[#f9d200] transition-colors">Free Material</Link>
             <Link href="/pyq" className="hover:text-[#f9d200] transition-colors">PYQs</Link>
             <Link href="#reviews" className="hover:text-[#f9d200] transition-colors">Reviews</Link>
+            <Link href="/subscription-policy" className="hover:text-[#f9d200] transition-colors">Cancellation Policy</Link>
             <Link href="/test-series" onClick={handleTestSeriesClick} className="bg-[#f9d200] text-[#162b66] px-4 py-2 rounded-md hover:bg-yellow-500 font-bold transition-colors">
               Test Series
             </Link>
@@ -200,6 +201,7 @@ export default function Homepage() {
             <Link href="/resources" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-[#f9d200]">Free Material</Link>
             <Link href="/pyq" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-[#f9d200]">PYQs</Link>
             <Link href="#reviews" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-[#f9d200]">Reviews</Link>
+            <Link href="/subscription-policy" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-[#f9d200]">Cancellation Policy</Link>
             <Link href="/test-series" onClick={handleTestSeriesClick} className="block text-center bg-[#f9d200] text-[#162b66] px-4 py-3 rounded-md font-bold mt-2">
               Book Test Series
             </Link>
@@ -391,6 +393,12 @@ export default function Homepage() {
               <button disabled={isSubmitting} type="submit" className="w-full bg-[#162b66] text-white font-bold text-lg py-4 rounded-lg hover:bg-blue-900 transition-colors mt-2 shadow-lg">
                 {isSubmitting ? 'Requesting...' : 'Get Callback'}
               </button>
+              <p className="text-[11px] text-center text-gray-500 pt-1">
+                Flexible fee plans available. Read our{' '}
+                <Link href="/subscription-policy" className="text-[#162b66] underline font-semibold hover:text-[#00b4d8]">
+                  Subscription, Auto-Pay &amp; Cancellation Policy
+                </Link>.
+              </p>
               {submitStatus && <p className="text-center font-bold text-green-600 mt-2">{submitStatus}</p>}
             </form>
           </div>
@@ -568,10 +576,15 @@ export default function Homepage() {
             <p className="text-xs font-bold text-[#f9d200] uppercase tracking-wider mb-2">
               Pioneer Academy Bikaner — A Unit of Prem Kanwar Group of Education
             </p>
-            <p className="text-sm text-gray-400">Bikaner&apos;s premier coaching institute for JEE Main, Advanced, NEET, and Foundation preparation.</p>
+            <p className="text-sm text-gray-400 mb-3">Bikaner&apos;s premier coaching institute for JEE Main, Advanced, NEET, and Foundation preparation.</p>
+            <div className="flex flex-wrap gap-4 text-xs font-semibold text-gray-300">
+              <Link href="/subscription-policy" className="underline hover:text-[#f9d200] transition">
+                Subscription, Auto-Pay &amp; Cancellation Policy
+              </Link>
+            </div>
           </div>
           <div className="md:text-right">
-            <h4 className="font-bold text-white mb-2 text-lg">Contact & Admissions</h4>
+            <h4 className="font-bold text-white mb-2 text-lg">Contact &amp; Admissions</h4>
             <p className="mb-1 text-sm">Near City Dispensary No. 6, Outside Nathusar Gate, Bikaner</p>
             <p className="text-[#f9d200] font-bold text-lg mt-3 flex flex-col sm:flex-row sm:justify-end gap-2 sm:gap-4">
               <span>8302224782</span>
