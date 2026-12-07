@@ -464,7 +464,7 @@ export default function Homepage() {
               { name: "Mr. Girish Sharma", role: "HOD Physics" },
               { name: "Mr. Sumit Yogi", role: "HOD Biology" },
               { name: "Mr. Ashish Bissa", role: "HOD Mathematics" },
-              { name: "Mr. Jai Dhaiya", role: "HOD Chemistry" }
+              { name: "Mr. Abhishek Kumar", role: "HOD Chemistry" }
             ].map((hod, idx) => (
               <div key={idx} className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 text-center hover:border-[#00b4d8] hover:shadow-md transition-all">
                 <h4 className="text-lg font-black text-gray-900 mb-1">{hod.name}</h4>
